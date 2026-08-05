@@ -1,6 +1,8 @@
 # agents-md
 
-Personal engineering principles for AI coding agents (Grok / Claude / Codex).
+Personal AGENTS.md engineering principles for AI coding agents (Grok / Claude / Codex / Cursor).
+
+給 AI 編程 Agent 的 8 條工程原則：少寫多餘抽象、優先複用、分層成長、長期架構決策。
 
 ## Auto-load (Grok)
 
@@ -18,17 +20,13 @@ To commit the same rules into a new repository:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/tern/agents-md/main/AGENTS.md -o AGENTS.md
-# or
-gh api repos/tern/agents-md/contents/AGENTS.md --jq .content | base64 -d > AGENTS.md
 ```
 
-## Principles (summary)
+## 來源
 
-- No backward-compat shims; delete obsolete paths
-- Simplest implementation that fully meets current needs
-- Layered growth on a working end-to-end product
-- Modular components with clear separation of concerns
-- Prefer maintained libraries over reinvention
-- Check existing dependencies before adding or reimplementing
-- Long-term architecture decisions only (no throwaway shortcuts)
-- Adopt proven patterns from mature products
+- 整理與說明：https://x.com/AYi_AInotes/status/2084522269745820010
+- 原始 8 條規則出自 Vercel Next.js 工程師 Marcos Hernanz（約 60B tokens 經驗總結）
+
+## 注意
+
+較適合 side project、內部工具與原型。生產環境請自行放寬「不保留向後相容」等激進條款。
